@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181b24"/>
+      <stop offset="100%" stop-color="#0c0d12"/>
+    </linearGradient>
+    <linearGradient id="redGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff1a26"/>
+      <stop offset="100%" stop-color="#b20710"/>
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background container -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bgGrad)" stroke="#e50914" stroke-width="4" stroke-opacity="0.8"/>
+
+  <!-- Stylized NetMirror 'N' -->
+  <!-- Left Column -->
+  <rect x="28" y="28" width="16" height="72" rx="4" fill="url(#redGrad)"/>
+
+  <!-- Right Column -->
+  <rect x="84" y="28" width="16" height="72" rx="4" fill="url(#redGrad)"/>
+
+  <!-- Diagonal Connector -->
+  <polygon points="28,28 44,28 100,100 84,100" fill="#e50914"/>
+
+  <!-- Mirror Gleam Accent -->
+  <line x1="38" y1="96" x2="90" y2="32" stroke="url(#glowGrad)" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+</svg>
