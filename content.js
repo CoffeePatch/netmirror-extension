@@ -2,6 +2,8 @@
 // Automatically enables smooth mouse wheel horizontal scrolling and click-and-drag panning on mobile trays.
 
 (function() {
+  if (!/^([a-z0-9-]+\.)?(net\d+\.cc|netmirror\.(app|cc))$/i.test(location.hostname)) return;
+
   const TRAY_SELECTORS = [
     '.ott-apps',
     '.inner-mob-tray-container',

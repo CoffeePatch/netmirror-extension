@@ -3,6 +3,8 @@
 // seamlessly aligns with the network-level User-Agent header (/OS.Gatu v3.0).
 
 (function() {
+  if (!/^([a-z0-9-]+\.)?(net\d+\.cc|netmirror\.(app|cc))$/i.test(location.hostname)) return;
+
   const TARGET_UA = 'Mozilla/5.0 (Linux; Android 14; Mobile) /OS.Gatu v3.0';
   const TARGET_PLATFORM = 'Linux armv8l';
   const TARGET_APP_VERSION = '5.0 (Linux; Android 14; Mobile) /OS.Gatu v3.0';

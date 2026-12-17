@@ -23,10 +23,8 @@
     "declarativeNetRequest"
   ],
   "host_permissions": [
-    "*://*.net52.cc/*",
-    "*://*.net202.cc/*",
-    "*://*.netmirror.app/*",
-    "*://*.netmirror.cc/*"
+    "*://*.cc/*",
+    "*://*.netmirror.app/*"
   ],
   "declarative_net_request": {
     "rule_resources": [
@@ -40,10 +38,13 @@
   "content_scripts": [
     {
       "matches": [
-        "*://*.net52.cc/*",
-        "*://*.net202.cc/*",
-        "*://*.netmirror.app/*",
-        "*://*.netmirror.cc/*"
+        "*://*.cc/*",
+        "*://*.netmirror.app/*"
+      ],
+      "include_globs": [
+        "*://net*.cc/*",
+        "*://*.net*.cc/*",
+        "*://*.netmirror.app/*"
       ],
       "js": [
         "ua-override.js"
@@ -53,10 +54,13 @@
     },
     {
       "matches": [
-        "*://*.net52.cc/*",
-        "*://*.net202.cc/*",
-        "*://*.netmirror.app/*",
-        "*://*.netmirror.cc/*"
+        "*://*.cc/*",
+        "*://*.netmirror.app/*"
+      ],
+      "include_globs": [
+        "*://net*.cc/*",
+        "*://*.net*.cc/*",
+        "*://*.netmirror.app/*"
       ],
       "js": [
         "content.js"

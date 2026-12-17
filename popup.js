@@ -3,12 +3,15 @@ document.addEventListener('DOMContentLoaded', () => {
   const copyBtn = document.getElementById('copy-ua-btn');
   const uaDisplay = document.getElementById('ua-display');
 
-  const NETMIRROR_URL = 'https://net52.cc/mobile/home?app=1';
+  const NETMIRROR_URL = 'https://net89.cc/mobile/home?app=1';
 
   if (openBtn) {
     openBtn.addEventListener('click', async () => {
       try {
-        const tabs = await chrome.tabs.query({ url: ['*://*.net52.cc/*', '*://*.net202.cc/*', '*://*.netmirror.app/*'] });
+        const candidates = await chrome.tabs.query({ url: ['*://*.cc/*', '*://*.netmirror.app/*'] });
+        const tabs = candidates.filter((t) =>
+          t.url && /^https?:\/\/([a-z0-9-]+\.)?(net\d+\.cc|netmirror\.(app|cc))(\/|$)/i.test(t.url)
+        );
         if (tabs && tabs.length > 0) {
           // Focus existing tab
           await chrome.windows.update(tabs[0].windowId, { focused: true });
